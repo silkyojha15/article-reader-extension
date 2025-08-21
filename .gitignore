@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Node/others (just in case)
+node_modules/
+dist/
+build/
+
+# GitHub artifacts
+*.zip
